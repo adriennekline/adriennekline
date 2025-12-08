@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @adriennekline
-- 👀 I am the Head of AI & Engineering at our Center for AI @ Northwestern Medicine
-- 🌱 I’m currently learning kotlin to create a mobile app 
-- 💞️ I’m looking to collaborate/consult for problems with AI/ML based problems in medicine - model dev, scaling, reliability
+- 👀 I am a professor at Northwestern University and PI of the TENSOR lab: https://sites.northwestern.edu/tensorlab/ 
+- 🌱 I’m currently working at getting better @ React and Vite!
 - 📫 How to reach me: askline1@gmail.com
 
